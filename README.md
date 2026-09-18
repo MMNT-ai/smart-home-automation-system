@@ -139,8 +139,8 @@ The custom PCB was designed and routed to house the ESP32 breakout, sensor heade
 ## 👥 Project Contributors & Mentorship
 
 * **Development Team:**
-  * **Mohamed Mostafa**
-  * **Ali Tamer**
-  * **Abdulrahman Muhammad**
-  * **Malak Salah**
+  * [Mohamed Mostafa](https://github.com/MMNT-ai)
+  * [Ali Tamer](https://github.com/alitamer-101)
+  * [Abdulrahman Muhammad](https://github.com/USERNAME_HERE)
+  * [Malak Salah](https://github.com/USERNAME_HERE)
 * **Program:** Maker Internship Program 2026 — *Egypt Makes Electronics (EME)*
