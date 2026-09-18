@@ -130,8 +130,9 @@ The custom PCB was designed and routed to house the ESP32 breakout, sensor heade
   <p><em>Figure 3: Custom PCB 3D rendering and 2-layer routing layout designed in EasyEDA.</em></p>
 </div>
 
-* **Interactive Online Simulation:** Fully validated via Wokwi ESP32 Simulation[cite: 14]. Access details located in [`simulation/Wokwi Simulation Link.docx`](simulation/)[cite: 12].
-* **CAD Design Files:** Source schematics and routing archives are stored in [`hardware/pcb/`](hardware/pcb/)[cite: 11, 14].
+* **Fritzing Circuit Model:** Hardware breadboard routing is documented in [`hardware/fritzing/Smart Home Automation.fzz`](hardware/fritzing/).
+* **CAD Design Files:** Source schematics and routing archives are stored in [`hardware/pcb/Smart_Home_Automation.json`](hardware/pcb/) and [`hardware/pcb/PCB_Smart_Home_Automation.json`](hardware/pcb/)[cite: 15].
+* **Interactive Online Simulation:** Validated via Wokwi ESP32 simulation environment. Access details are located in [`simulation/Wokwi Simulation Link.docx`](simulation/) and visual snapshot in [`simulation/simulation.jpg`](simulation/)[cite: 16].
 
 ---
 
