@@ -1,0 +1,270 @@
+{
+  "uuid": "047ca8ba7a5ccc2bc551dbc124a90d4e",
+  "path": "Offline/task4",
+  "name": "task4",
+  "content": "",
+  "created_at": "2026-09-10 14:36:13",
+  "updated_at": "2026-09-11 17:20:51",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "06a6d2da2ff9d34c54936dd05ccfab61",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "3ec77201bbcd4ecd8722658d581a4e60": 2,
+        "fef609bf853c4723b7c52a2d8b509867": 1,
+        "290de94f632042f9b13fc1d395913a5a": 3,
+        "d1967012734640e5b2f2cc1ea764740b": 1,
+        "415920bd225b4056a8f7506a6b412c83": 3,
+        "5b42ab036f5a46cf96b03e304d2d22d1": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "ESP32 WROOM 30 pins",
+          1,
+          "ESP32 DEVKIT 30 PINS",
+          "1",
+          {
+            "Manufacturer Part": "ESP32-WROOM-32",
+            "Manufacturer": "Espressif Systems",
+            "Supplier": "",
+            "Supplier Part": "ESP32-WROOM-32"
+          }
+        ],
+        [
+          "pin",
+          2,
+          "HDR-TH_3P-P2.54-V-F_310-XX-103-61-001000",
+          "BUZZER,LED",
+          {
+            "Manufacturer Part": "311-13-103-61-001000",
+            "Manufacturer": "Mill-Max Mfg. Corp.",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6998011"
+          }
+        ],
+        [
+          "5V",
+          3,
+          "HDR-TH_3P-P2.54-V-F_310-XX-103-61-001000",
+          "DHT11,OLED,PIR",
+          {
+            "Manufacturer Part": "311-13-103-61-001000",
+            "Manufacturer": "Mill-Max Mfg. Corp.",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6998011"
+          }
+        ],
+        [
+          "3,3V",
+          2,
+          "HDR-TH_4P-P2.54-V-M-A",
+          "FLAME,LDR",
+          {
+            "Manufacturer Part": "5-146276-4",
+            "Manufacturer": "TE Connectivity(泰科电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C3332208"
+          }
+        ],
+        [
+          "RS1-06-G",
+          1,
+          "HDR-TH_6P-P2.54-V-F_4",
+          "MOTOR",
+          {
+            "Manufacturer Part": "RS1-06-G",
+            "Manufacturer": "ADAM TECH",
+            "Supplier": "LCSC",
+            "Supplier Part": "C21641846"
+          }
+        ],
+        [
+          "12V",
+          1,
+          "HDR-F-2.54_1X2",
+          "POWER",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C49661"
+          }
+        ],
+        [
+          "330",
+          1,
+          "R_AXIAL-0.4",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1789126355,
+      "createTime": 1789043774,
+      "histories": [],
+      "created_at": "2026-09-10 14:36:14",
+      "updated_at": "2026-09-11 13:32:35"
+    },
+    {
+      "uuid": "90a80ad07721b103e3e62058e255dc5b",
+      "puuid": "047ca8ba7a5ccc2bc551dbc124a90d4e",
+      "title": "PCB_task4",
+      "filename": "PCB_task4.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "3f9a1ceaf4ed418aa0f752a950c0f2a9": 3,
+        "cb3e7fc4f9b84e5fa91ef3307f665f8c": 3,
+        "36b1306a115341f4b4d9407fb34974e0": 2,
+        "e8bc3082ca8141aa81bf49b308b3e801": 1,
+        "5905db98cde4487fbb177070aa85bbe1": 1,
+        "fcf95eb6ffc74df1821c99210f841c12": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "pin",
+          1,
+          "HDR-TH_3P-P2.54-V-F_310-XX-103-61-001000",
+          "BUZZER",
+          {
+            "Manufacturer Part": "311-13-103-61-001000",
+            "Manufacturer": "Mill-Max Mfg. Corp.",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6998011"
+          }
+        ],
+        [
+          "5V",
+          2,
+          "HDR-TH_3P-P2.54-V-F_310-XX-103-61-001000",
+          "DHT11,PIR",
+          {
+            "Manufacturer Part": "311-13-103-61-001000",
+            "Manufacturer": "Mill-Max Mfg. Corp.",
+            "Supplier": "LCSC",
+            "Supplier Part": "C6998011"
+          }
+        ],
+        [
+          "3,3V",
+          2,
+          "HDR-TH_4P-P2.54-V-M-A",
+          "FLAME,LDR",
+          {
+            "Manufacturer Part": "5-146276-4",
+            "Manufacturer": "TE Connectivity(泰科电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C3332208"
+          }
+        ],
+        [
+          "5V",
+          1,
+          "HDR-TH_4P-P2.54-V-M-A",
+          "OLED",
+          {
+            "Manufacturer Part": "5-146276-4",
+            "Manufacturer": "TE Connectivity(泰科电子)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C3332208"
+          }
+        ],
+        [
+          "pin",
+          1,
+          "HDR-F-2.54_1X2",
+          "LED",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C49661"
+          }
+        ],
+        [
+          "12V",
+          1,
+          "HDR-F-2.54_1X2",
+          "POWER",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C49661"
+          }
+        ],
+        [
+          "RS1-06-G",
+          1,
+          "HDR-TH_6P-P2.54-V-F_4",
+          "MOTOR",
+          {
+            "Manufacturer Part": "RS1-06-G",
+            "Manufacturer": "ADAM TECH",
+            "Supplier": "LCSC",
+            "Supplier Part": "C21641846"
+          }
+        ],
+        [
+          "330",
+          1,
+          "R_AXIAL-0.4",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "ESP32 WROOM 30 pins",
+          1,
+          "ESP32 DEVKIT 30 PINS",
+          "1",
+          {
+            "Manufacturer Part": "ESP32-WROOM-32",
+            "Manufacturer": "Espressif Systems",
+            "Supplier": "",
+            "Supplier Part": "ESP32-WROOM-32"
+          }
+        ]
+      ],
+      "updateTime": 1789140051,
+      "createTime": 1789138801,
+      "histories": [],
+      "created_at": "2026-09-11 17:00:01",
+      "updated_at": "2026-09-11 17:20:51"
+    }
+  ],
+  "sort": [],
+  "title": "task4",
+  "foldername": "task4",
+  "schfilename": "task4.json",
+  "schfilemtime": 1789126355085
+}
